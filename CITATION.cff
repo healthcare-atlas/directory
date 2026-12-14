@@ -19,7 +19,7 @@ authors:
     affiliation: University of Exeter
     orcid: 'https://orcid.org/0000-0002-6596-3479'
 repository-code: 'https://github.com/healthcare-atlas/directory'
-url: 'https://atlas.hsma.co.uk/'
+url: 'https://healthcare-atlas.github.io/directory/'
 abstract: >-
   A directory of open-source tools, packages, and projects for analytics and
   decision science in healthcare.

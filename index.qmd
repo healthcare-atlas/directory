@@ -145,19 +145,19 @@ Click on the links below, or use the menu bar to navigate.
 
 ::::: {.value-box-row columns="4" width="100%" align="center" min-height="180px" icon-size="4.5rem" font-size="0.9rem" color="#009c92" value-font-size="1.7rem"}
 
-:::: {.value-box icon="bi-tools" href="https://atlas.hsma.co.uk/packages_projects_tools/" value="Packages, Projects<br/>& Tools"}
+:::: {.value-box icon="bi-tools" href="https://healthcare-atlas.github.io/directory/packages_projects_tools/" value="Packages, Projects<br/>& Tools"}
 A showcase of projects, code packages, scripts and other resources that may be of use
 ::::
 
-:::: {.value-box icon="bi-book" href="https://atlas.hsma.co.uk/books_training/" value="Books, Training<br/>& Communities"}
+:::: {.value-box icon="bi-book" href="https://healthcare-atlas.github.io/directory/books_training/" value="Books, Training<br/>& Communities"}
 Books, courses, tutorials and communities to help you build your skills
 ::::
 
-:::: {.value-box icon="bi-lightbulb" href="https://atlas.hsma.co.uk/techniques/" value="Techniques"}
+:::: {.value-box icon="bi-lightbulb" href="https://healthcare-atlas.github.io/directory/techniques/" value="Techniques"}
 An overview of advanced analytics, operational research and data science techniques and their possible applications
 ::::
 
-:::: {.value-box icon="bi-file-earmark-bar-graph" href="https://atlas.hsma.co.uk/graph_catalogue/" value="Graph Gallery"}
+:::: {.value-box icon="bi-file-earmark-bar-graph" href="https://healthcare-atlas.github.io/directory/graph_catalogue/" value="Graph Gallery"}
 A showcase of graph types of use in healthcare contexts
 ::::
 
@@ -165,7 +165,7 @@ A showcase of graph types of use in healthcare contexts
 
 ::::::
 
-::: {.value-box icon="bi-play-btn" href="https://atlas.hsma.co.uk/recordings/" value="Recordings Finder" color="#00505A" width="100%" icon-position="left" icon-size="3.5rem" font-size="0.9rem" align="left"}
+::: {.value-box icon="bi-play-btn" href="https://healthcare-atlas.github.io/directory/recordings/" value="Recordings Finder" color="#00505A" width="100%" icon-position="left" icon-size="3.5rem" font-size="0.9rem" align="left"}
 Search hundreds of recorded conference talks, webinars, workshops and network huddles from across the health and care analytics community, all in one place
 :::
 
@@ -185,7 +185,7 @@ Interested in what's changed since you last visited? Take a look at the most rec
 ::: {#newest}
 :::
 
-Click [here](https://atlas.hsma.co.uk/packages_projects_tools/packages_projects_tools.html) to view all projects, packages and tools.
+Click [here](https://healthcare-atlas.github.io/directory/packages_projects_tools/) to view all projects, packages and tools.
 
 ## Contributions
 
@@ -197,7 +197,7 @@ Please see our [contributors page](contributing/index.qmd) for instructions on h
 
 ::::: {.value-box-row columns="2" width="100%" align="center" value-font-size="2rem" font-size="0.9rem"}
 
-:::: {.value-box href="https://atlas.hsma.co.uk/packages_projects_tools/" color="#009c92" value="<i class='bi bi-tools'></i>&nbsp;`{python} get_counts('PPT_ENTRY_COUNT')`"}
+:::: {.value-box href="https://healthcare-atlas.github.io/directory/packages_projects_tools/" color="#009c92" value="<i class='bi bi-tools'></i>&nbsp;`{python} get_counts('PPT_ENTRY_COUNT')`"}
 Packages, Projects and Tools Documented
 ::::
 
@@ -209,7 +209,7 @@ Package, Project and Tool Entries to be Written
 
 ::::: {.value-box-row columns="2" width="100%" align="center" value-font-size="2rem" font-size="0.9rem"}
 
-:::: {.value-box href="https://atlas.hsma.co.uk/books_training/" color="#009c92" value="<i class='bi bi-book'></i>&nbsp;`{python} get_counts('BOOKS_TRAINING_ENTRY_COUNT')`"}
+:::: {.value-box href="https://healthcare-atlas.github.io/directory/books_training/" color="#009c92" value="<i class='bi bi-book'></i>&nbsp;`{python} get_counts('BOOKS_TRAINING_ENTRY_COUNT')`"}
 Books, Training and Community Resources Documented
 ::::
 
@@ -221,7 +221,7 @@ Book, Training and Community Entries to be Written
 
 ::::: {.value-box-row columns="2" width="100%" align="center" value-font-size="2rem" font-size="0.9rem"}
 
-:::: {.value-box href="https://atlas.hsma.co.uk/techniques/" color="#009c92" value="<i class='bi bi-lightbulb'></i>&nbsp;`{python} get_counts('TECHNIQUE_ENTRY_COUNT')`"}
+:::: {.value-box href="https://healthcare-atlas.github.io/directory/techniques/" color="#009c92" value="<i class='bi bi-lightbulb'></i>&nbsp;`{python} get_counts('TECHNIQUE_ENTRY_COUNT')`"}
 Techniques Described
 ::::
 
@@ -233,7 +233,7 @@ Technique Entries to be Written
 
 ::::: {.value-box-row columns="2" width="100%" align="center" value-font-size="2rem" font-size="0.9rem"}
 
-:::: {.value-box href="https://atlas.hsma.co.uk/graph_catalogue/" color="#009c92" value="<i class='bi bi-file-earmark-bar-graph'></i>&nbsp;`{python} get_counts('GRAPH_GALLERY_ENTRY_COUNT')`"}
+:::: {.value-box href="https://healthcare-atlas.github.io/directory/graph_catalogue/" color="#009c92" value="<i class='bi bi-file-earmark-bar-graph'></i>&nbsp;`{python} get_counts('GRAPH_GALLERY_ENTRY_COUNT')`"}
 Graph Examples
 ::::
 

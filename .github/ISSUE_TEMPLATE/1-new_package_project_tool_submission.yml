@@ -9,7 +9,7 @@ body:
     attributes:
       label: Package, project or tool name
       placeholder: e.g. vidigi, bupaR, SimPy
-      description: Replace this with the name that should appear when visitors are scrolling through the [packages, projects and tools page](https://atlas.hsma.co.uk/packages_projects_tools/packages_projects_tools.html).
+      description: Replace this with the name that should appear when visitors are scrolling through the [packages, projects and tools page](https://healthcare-atlas.github.io/directory/packages_projects_tools/).
     validations:
       required: true
 
@@ -55,7 +55,7 @@ body:
     id: summary
     attributes:
       label: Short summary
-      description: A short summary of what this package, project or tool does. This should be between 50 and 200 words. It will be displayed when visitors are scrolling through the [packages, projects and tools page](https://atlas.hsma.co.uk/packages_projects_tools/packages_projects_tools.html).
+      description: A short summary of what this package, project or tool does. This should be between 50 and 200 words. It will be displayed when visitors are scrolling through the [packages, projects and tools page](https://healthcare-atlas.github.io/directory/packages_projects_tools/).
       placeholder: e.g. NHSRplotthedots is an R package that simplifies the creation and automation of statistical process control (SPC) charts for KPIs. It helps analysts and teams move beyond static KPIs to understand true performance variation and identify opportunities for improvement.
 
   - type: textarea
