@@ -1,6 +1,6 @@
 {
-  "projectName": "decision_intelligence_atlas",
-  "projectOwner": "hsma-programme",
+  "projectName": "directory",
+  "projectOwner": "healthcare-atlas",
   "files": [
     "README.md",
     "index.qmd",

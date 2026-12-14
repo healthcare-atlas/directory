@@ -132,7 +132,7 @@ Please note that inclusion of a resource on this site does not imply that the HS
 
 Inclusion of a resource on this page also does not indicate endorsement of the resource author of the HSMA programme, NIHR, the Atlas, or the description written of the resource.
 
-If you have any concerns, or would like any content to be removed, please [raise an issue on the repository](https://github.com/hsma-programme/decision_intelligence_atlas/issues/new/choose).
+If you have any concerns, or would like any content to be removed, please [raise an issue on the repository](https://github.com/healthcare-atlas/directory/issues/new/choose).
 
 :::
 

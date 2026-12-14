@@ -18,8 +18,8 @@ authors:
     email: a.heather2@exeter.ac.uk
     affiliation: University of Exeter
     orcid: 'https://orcid.org/0000-0002-6596-3479'
-repository-code: 'https://github.com/hsma-programme/hsma6_des_book/'
-url: 'https://des.hsma.co.uk/'
+repository-code: 'https://github.com/healthcare-atlas/directory'
+url: 'https://atlas.hsma.co.uk/'
 abstract: >-
   A directory of open-source tools, packages, and projects for analytics and
   decision science in healthcare.

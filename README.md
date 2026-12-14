@@ -1,4 +1,4 @@
-[![All Contributors](https://img.shields.io/github/all-contributors/hsma-programme/decision_intelligence_atlas?color=ee8449&style=flat-square)](#contributors)
+[![All Contributors](https://img.shields.io/github/all-contributors/healthcare-atlas/directory?color=ee8449&style=flat-square)](#contributors)
 
 **Welcome to the Healthcare Services Analytics & Decision Science Atlas. This is a directory of open-source tools, packages, and projects for analytics and decision science in healthcare.**
 
@@ -34,13 +34,13 @@ Contributions are very welcome!
 
 ### Getting involved in discussions
 
-Interested in discussing some aspect of the Atlas? Got an opinion on how it should be structured, the sort of thing it should showcase, how it's laid out, or the branding? For these higher-level discussions, head over to the [discussions](https://github.com/hsma-programme/decision_intelligence_atlas/discussions) tab of our GitHub.
+Interested in discussing some aspect of the Atlas? Got an opinion on how it should be structured, the sort of thing it should showcase, how it's laid out, or the branding? For these higher-level discussions, head over to the [discussions](https://github.com/healthcare-atlas/directory/discussions) tab of our GitHub.
 
 ### Raising Issues
 
 Spotted a bug? Got an idea for a potential improvement?
 
-Please head over to our [issues](https://github.com/hsma-programme/decision_intelligence_atlas/issues) page and open a new issue - or see if you can contribute to any of the ones already open.
+Please head over to our [issues](https://github.com/healthcare-atlas/directory/issues) page and open a new issue - or see if you can contribute to any of the ones already open.
 
 ### Contributing an entry
 
@@ -48,11 +48,11 @@ The Atlas has five kinds of entry: packages, projects and tools; books, training
 
 #### via GitHub Issues (code-free approach!)
 
-If you wish to submit a tool, package, project, book, training resource or community but are not confident with GitHub and Quarto (or you just have a simple submission to make), you can submit a GitHub issue via our template: [https://github.com/hsma-programme/decision_intelligence_atlas/issues/new/choose](https://github.com/hsma-programme/decision_intelligence_atlas/issues/new/choose)
+If you wish to submit a tool, package, project, book, training resource or community but are not confident with GitHub and Quarto (or you just have a simple submission to make), you can submit a GitHub issue via our template: [https://github.com/healthcare-atlas/directory/issues/new/choose](https://github.com/healthcare-atlas/directory/issues/new/choose)
 
 This will collect all the required information and use it to automatically generate a new folder and file in the correct format, raising it as a 'pull request' for inclusion in the atlas. A repository administrator will then review the auto-created file, make any tweaks and fixes required, and let you know when your contribution is live.
 
-For techniques and graphs, you can [suggest an entry](https://github.com/hsma-programme/decision_intelligence_atlas/issues/new/choose) with an issue, or write it yourself using a template (see below).
+For techniques and graphs, you can [suggest an entry](https://github.com/healthcare-atlas/directory/issues/new/choose) with an issue, or write it yourself using a template (see below).
 
 #### Advanced option: contributing a .qmd file
 
@@ -116,7 +116,7 @@ It will take a few minutes, but you should then be presented with a web-based ve
 
 The Atlas lists recordings of conference talks, webinars, workshops and lectures from several YouTube playlists. Each set of recordings has its own Atlas entry with a searchable table of talks (for example, [NHS-OA Community: Conference Recordings](https://atlas.hsma.co.uk/books_training/nhs_oa_conference_recordings/)), and all of them are combined in the [Recordings Finder](https://atlas.hsma.co.uk/recordings/).
 
-Don't want to touch the code? [Raise an issue](https://github.com/hsma-programme/decision_intelligence_atlas/issues/new/choose) with a link to the playlist or channel, and we'll add it for you.
+Don't want to touch the code? [Raise an issue](https://github.com/healthcare-atlas/directory/issues/new/choose) with a link to the playlist or channel, and we'll add it for you.
 
 #### How it fits together
 
