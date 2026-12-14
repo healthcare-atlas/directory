@@ -18,7 +18,7 @@ The two CSV files in this folder list the permitted `categories` and `tool-langu
 
 ## Creating an entry
 
-1. **Copy the template folder** into the folder from the table above, and rename it after your entry, e.g. `templates/techniques/` → `techniques/queueing_theory/`. Use only lower-case letters, numbers, hyphens (`-`) or underscores (`_`) - no spaces. The folder name becomes the page's address, e.g. `atlas.hsma.co.uk/techniques/queueing_theory/`.
+1. **Copy the template folder** into the folder from the table above, and rename it after your entry, e.g. `templates/techniques/` → `techniques/queueing_theory/`. Use only lower-case letters, numbers, hyphens (`-`) or underscores (`_`) - no spaces. The folder name becomes the page's address, e.g. `healthcare-atlas.github.io/directory/techniques/queueing_theory/`.
 
 2. **Fill in the header** (the "front matter" between the two `---` lines at the top of `index.qmd`). Every field has a comment explaining it. Lines starting with `#` are comments - you can leave them in or delete them. In particular:
     * Set `date` to today's date and time, e.g. `date: "2026-01-31T10:00:00+00:00"`. It's used to order the homepage's "Most recently added or updated" list, and the checks fail until it's set.
@@ -43,7 +43,7 @@ The two CSV files in this folder list the permitted `categories` and `tool-langu
 
 6. **Open a pull request.** A member of the Atlas team will review it, and may make small changes before it's published.
 
-To edit an existing entry, find its folder from the page's address (e.g. `atlas.hsma.co.uk/packages_projects_tools/vidigi/` is `packages_projects_tools/vidigi/index.qmd`) and edit it in the same way. Update its `date` if you've made substantial changes.
+To edit an existing entry, find its folder from the page's address (e.g. `healthcare-atlas.github.io/directory/packages_projects_tools/vidigi/` is `packages_projects_tools/vidigi/index.qmd`) and edit it in the same way. Update its `date` if you've made substantial changes.
 
 ## Where an entry appears
 
@@ -67,7 +67,7 @@ Every entry also appears in the homepage's carousels.
 
 ## Choosing a rating
 
-Packages, projects and tools, and books and training entries, have a `status` rating. The definitions below are also shown on the [Packages, Projects & Tools](https://atlas.hsma.co.uk/packages_projects_tools/) page. It isn't an exact science - it's just to give people a sense of how easy the work is to reuse - so give your reasons in `rationale-for-status`. If you rate it Bronze or Silver, say what's keeping it from a higher rating.
+Packages, projects and tools, and books and training entries, have a `status` rating. The definitions below are also shown on the [Packages, Projects & Tools](https://healthcare-atlas.github.io/directory/packages_projects_tools/) page. It isn't an exact science - it's just to give people a sense of how easy the work is to reuse - so give your reasons in `rationale-for-status`. If you rate it Bronze or Silver, say what's keeping it from a higher rating.
 
 * **Gold**: either a well-parameterised script that is easily adapted for new use cases, with excellent documentation; a web-based or other tool with adjustable parameters; or a package. To be Gold, it should have extensive tests and clear documentation, and be a well-established project that is actively maintained.
 * **Silver**: either a script that isn't optimised for reuse but is well documented and could be adapted; a web-based or other tool with adjustable parameters; or a package. Compared with Gold, it may have fewer automated tests, less documentation, or limited adoption or maintenance.
