@@ -201,7 +201,7 @@ Please see our [contributors page](contributing/index.qmd) for instructions on h
 Packages, Projects and Tools Documented
 ::::
 
-:::: {.value-box href="https://github.com/orgs/hsma-programme/projects/2/views/8" color="#00505A" value="<i class='bi bi-pencil'></i>&nbsp;PROPOSED_PPT_ENTRY_COUNT"}
+:::: {.value-box href="https://github.com/orgs/healthcare-atlas/projects/2/views/4" color="#00505A" value="<i class='bi bi-pencil'></i>&nbsp;PROPOSED_PPT_ENTRY_COUNT"}
 Package, Project and Tool Entries to be Written
 ::::
 
@@ -213,7 +213,7 @@ Package, Project and Tool Entries to be Written
 Books, Training and Community Resources Documented
 ::::
 
-:::: {.value-box href="https://github.com/orgs/hsma-programme/projects/2/views/16" color="#00505A" value="<i class='bi bi-pencil'></i>&nbsp;PROPOSED_BOOKS_TRAINING_ENTRY_COUNT"}
+:::: {.value-box href="https://github.com/orgs/healthcare-atlas/projects/2/views/7" color="#00505A" value="<i class='bi bi-pencil'></i>&nbsp;PROPOSED_BOOKS_TRAINING_ENTRY_COUNT"}
 Book, Training and Community Entries to be Written
 ::::
 
@@ -225,7 +225,7 @@ Book, Training and Community Entries to be Written
 Techniques Described
 ::::
 
-:::: {.value-box href="https://github.com/orgs/hsma-programme/projects/2/views/10" color="#00505A" value="<i class='bi bi-pencil'></i>&nbsp;PROPOSED_TECHNIQUE_ENTRY_COUNT"}
+:::: {.value-box href="https://github.com/orgs/healthcare-atlas/projects/2/views/5" color="#00505A" value="<i class='bi bi-pencil'></i>&nbsp;PROPOSED_TECHNIQUE_ENTRY_COUNT"}
 Technique Entries to be Written
 ::::
 
@@ -237,7 +237,7 @@ Technique Entries to be Written
 Graph Examples
 ::::
 
-:::: {.value-box href="https://github.com/orgs/hsma-programme/projects/2/views/9" color="#00505A" value="<i class='bi bi-pencil'></i>&nbsp;PROPOSED_GRAPH_GALLERY_ENTRY_COUNT"}
+:::: {.value-box href="https://github.com/orgs/healthcare-atlas/projects/2/views/6" color="#00505A" value="<i class='bi bi-pencil'></i>&nbsp;PROPOSED_GRAPH_GALLERY_ENTRY_COUNT"}
 Graph Examples to be Written
 ::::
 
@@ -284,6 +284,6 @@ Please note that inclusion of a tool on this site does not imply that the HSMA t
 
 Inclusion of a tool on this page also does not indicate endorsement of the tool author of the HSMA programme, NIHR, the Atlas, or the description written of the tool.
 
-If you have any concerns, or would like any content to be removed, please [raise an issue on the repository](https://github.com/hsma-programme/decision_intelligence_atlas/issues/new/choose).
+If you have any concerns, or would like any content to be removed, please [raise an issue on the repository](https://github.com/healthcare-atlas/directory/issues/new/choose).
 
 :::

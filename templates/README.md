@@ -2,7 +2,7 @@
 
 This folder has a template for each kind of Atlas entry. Each entry is a folder containing an `index.qmd` file (plus any images it uses), so each template is a folder too: copy it, rename it, and fill it in.
 
-Not comfortable with GitHub and Quarto? You don't need to use these. You can [submit an issue](https://github.com/hsma-programme/decision_intelligence_atlas/issues/new/choose) instead, and we'll write the entry for you.
+Not comfortable with GitHub and Quarto? You don't need to use these. You can [submit an issue](https://github.com/healthcare-atlas/directory/issues/new/choose) instead, and we'll write the entry for you.
 
 ## Which template?
 

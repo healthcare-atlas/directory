@@ -45,11 +45,11 @@ website:
       - icon: github
         menu:
           - text: Submit an Atlas entry or a bug report
-            href: https://github.com/hsma-programme/decision_intelligence_atlas/issues/new/choose
+            href: https://github.com/healthcare-atlas/directory/issues/new/choose
           - text: View the code for the Atlas
-            href: https://github.com/hsma-programme/decision_intelligence_atlas
+            href: https://github.com/healthcare-atlas/directory
           - text: View planned Atlas entries
-            href: https://github.com/orgs/hsma-programme/projects/2/views/7
+            href: https://github.com/orgs/healthcare-atlas/projects/2/views/1
     right:
       - href: index.qmd
         text: Home
