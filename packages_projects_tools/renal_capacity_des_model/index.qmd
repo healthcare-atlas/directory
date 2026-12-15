@@ -35,7 +35,7 @@ This model was developed by the Strategy Unit in collaboration with the Midlands
 
 It is an open-source sequential SD-DES hybrid model of renal care with two components:
 
-* A [system dynamics (SD) model](https://github.com/hsma-programme/decision_intelligence_atlas/issues/182) of CKD progression.
+* A [system dynamics (SD) model](https://github.com/healthcare-atlas/directory/issues/182) of CKD progression.
 * A discrete-event simulation (DES) model of Kidney Replacement Therapy (KRT) patient pathways for capacity planning.
 
 Hybrid model:

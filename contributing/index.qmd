@@ -19,13 +19,13 @@ Think there's a graph type you think should be shared with the community? Even b
 
 Or what about an advanced analysis, data science or operational research technique you think we should include?
 
-You don't have to write the full thing - just [submit an issue](https://github.com/hsma-programme/decision_intelligence_atlas/issues/new/choose) on the Atlas's GitHub repository.
+You don't have to write the full thing - just [submit an issue](https://github.com/healthcare-atlas/directory/issues/new/choose) on the Atlas's GitHub repository.
 
 ![](assets/2025-12-01-18-02-15.png)
 
 Don't worry about accidentally submitting a duplicate - we'd rather hear about something ten times than not at all! But if you'd like to take a look, you can see all of the currently proposed entries in our GitHub project.
 
-[Click here to open the list of proposed Atlas entries in a new tab](https://github.com/orgs/hsma-programme/projects/2/views/7).
+[Click here to open the list of proposed Atlas entries in a new tab](https://github.com/orgs/healthcare-atlas/projects/2/views/1).
 
 ## Write an entry
 
@@ -33,7 +33,7 @@ Don't worry about accidentally submitting a duplicate - we'd rather hear about s
 
 Want to write some entries for us, but not confident working with GitHub and Quarto (the framework we build the site with)? No problem! We have a totally code free route to writing Atlas entries.
 
-Follow [this link](https://github.com/hsma-programme/decision_intelligence_atlas/issues/new/choose) to submit an issue on the Atlas's GitHub repository.
+Follow [this link](https://github.com/healthcare-atlas/directory/issues/new/choose) to submit an issue on the Atlas's GitHub repository.
 
 Choose 'New Package, Project or Tool Submission'
 
@@ -50,16 +50,16 @@ With a bit of GitHub actions wizardry, your form will be translated into the for
 :::{.callout-note}
 At the moment, it's only possible to contribute a package, project, tool, book, training resource or community in this way.
 
-You can still [suggest a technique or graph](https://github.com/hsma-programme/decision_intelligence_atlas/issues/new/choose) this way, or write one yourself using a template (see below).
+You can still [suggest a technique or graph](https://github.com/healthcare-atlas/directory/issues/new/choose) this way, or write one yourself using a template (see below).
 :::
 
 ### With code
 
 Like working with Quarto, or want to give it a try?
 
-There's a ready-to-fill template for every kind of Atlas entry - packages, projects and tools; books, training and communities; collections of recordings; techniques; and graphs. Just copy the template's folder, fill in the gaps, and make a pull request. The [templates guide](https://github.com/hsma-programme/decision_intelligence_atlas/tree/main/templates#readme) explains which template to use and how.
+There's a ready-to-fill template for every kind of Atlas entry - packages, projects and tools; books, training and communities; collections of recordings; techniques; and graphs. Just copy the template's folder, fill in the gaps, and make a pull request. The [templates guide](https://github.com/healthcare-atlas/directory/tree/main/templates#readme) explains which template to use and how.
 
-For more on working with the Atlas's code, including previewing your changes and using GitHub Codespaces, see the [instructions in our GitHub readme](https://github.com/hsma-programme/decision_intelligence_atlas?tab=readme-ov-file#advanced-option-contributing-a-qmd-file).
+For more on working with the Atlas's code, including previewing your changes and using GitHub Codespaces, see the [instructions in our GitHub readme](https://github.com/healthcare-atlas/directory?tab=readme-ov-file#advanced-option-contributing-a-qmd-file).
 
 ## Add a collection of recordings
 
@@ -69,11 +69,11 @@ The recordings are pulled automatically from YouTube playlists, and refreshed ev
 
 ### Without code
 
-Know of a YouTube playlist or channel with recordings that would be useful to people working in healthcare analytics? [Submit an issue](https://github.com/hsma-programme/decision_intelligence_atlas/issues/new/choose) on the Atlas's GitHub repository with a link to it, and a sentence or two about who publishes the recordings and what they cover. We'll take it from there.
+Know of a YouTube playlist or channel with recordings that would be useful to people working in healthcare analytics? [Submit an issue](https://github.com/healthcare-atlas/directory/issues/new/choose) on the Atlas's GitHub repository with a link to it, and a sentence or two about who publishes the recordings and what they cover. We'll take it from there.
 
 ### With code
 
-Adding a playlist to an existing collection, or a new collection of recordings, only takes a few lines in a configuration file. A collection can have its own entry, or be added to an existing one - for example, a table of training videos on the entry for the tool they teach. The Recordings Finder dates each recording by when it was published on YouTube, so if a playlist was uploaded long after the event, mention when the recordings were actually made on its entry. Durations are added automatically from YouTube. Recordings of a whole session or conference day are split into separate talks using the timestamps in their descriptions, so check the built table: lectures and workshops whose timestamps just mark their sections can be kept as one row. See the [instructions for adding YouTube recordings in our GitHub readme](https://github.com/hsma-programme/decision_intelligence_atlas?tab=readme-ov-file#adding-youtube-recordings) for details.
+Adding a playlist to an existing collection, or a new collection of recordings, only takes a few lines in a configuration file. A collection can have its own entry, or be added to an existing one - for example, a table of training videos on the entry for the tool they teach. The Recordings Finder dates each recording by when it was published on YouTube, so if a playlist was uploaded long after the event, mention when the recordings were actually made on its entry. Durations are added automatically from YouTube. Recordings of a whole session or conference day are split into separate talks using the timestamps in their descriptions, so check the built table: lectures and workshops whose timestamps just mark their sections can be kept as one row. See the [instructions for adding YouTube recordings in our GitHub readme](https://github.com/healthcare-atlas/directory?tab=readme-ov-file#adding-youtube-recordings) for details.
 
 You don't need a YouTube API key of your own to contribute. The videos' details are fetched by a GitHub Action that uses the Atlas's own key, stored securely in the repository. It runs every week, and maintainers can also run it by hand from the repository's Actions tab.
 
