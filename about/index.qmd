@@ -34,7 +34,7 @@ Finding it challenging to keep up with the endless number of webinars, newslette
 
 Huge thanks go to [Amy Heather](https://github.com/amyheather), who has contributed her time and expertise to the Atlas. You can find Amy's excellent work as part of the [STARS - Sharing Tools and Artefacts for Reusable Simulations in Healthcare](https://github.com/pythonhealthdatascience) programme.
 
-We're immensely grateful to everyone who contributes to this community Atlas - you can see our full list of contributors below or [in our GitHub readme](https://github.com/hsma-programme/decision_intelligence_atlas?tab=readme-ov-file#contributors):
+We're immensely grateful to everyone who contributes to this community Atlas - you can see our full list of contributors below or [in our GitHub readme](https://github.com/healthcare-atlas/directory?tab=readme-ov-file#contributors):
 
 <!-- ALL-CONTRIBUTORS-LIST:START - Do not remove or modify this section -->
 <!-- prettier-ignore-start -->
