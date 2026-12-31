@@ -1,0 +1,94 @@
+---
+title: "Splink: probabilistic record linkage and entity resolution"
+
+categories:
+  - General Open Analytics
+  - Machine Learning
+
+tool-language:
+  - Python
+
+status: '<span style="color: #D18B12FF">Gold</span>'
+
+author:
+  - name: Data Linking Team
+    affiliation: Ministry of Justice
+
+date: "2026-12-31T00:00:00+00:00"
+
+pub-info:
+  project-type: '<i class="fa-solid fa-hospital"></i>'
+
+  rationale-for-status: |
+    Splink is an actively maintained Python package with
+    extensive documentation and automated tests. It is widely
+    used across government, healthcare, academia and the
+    private sector.
+
+  abstract: |
+    Splink is a free, open-source Python package developed by
+    the Ministry of Justice for fast, scalable probabilistic
+    record linkage, deduplication and entity resolution.
+
+    Based on the Fellegi-Sunter model of record linkage,
+    Splink enables users to identify records relating to the
+    same person or entity where unique identifiers are
+    unavailable, incomplete or unreliable.
+
+  links:
+    - name: Code
+      url: https://github.com/moj-analytical-services/splink
+      icon: fa-brands fa-github
+    - name: Documentation
+      url: https://moj-analytical-services.github.io/splink/
+      icon: fa-solid fa-book
+    - name: PyPi
+      url: https://pypi.org/project/splink/
+      icon: fa-brands fa-python
+    - name: Paper
+      url: https://doi.org/10.23889/ijpds.v7i3.1794
+      icon: fa-solid fa-file-contract
+    - name: Use cases
+      url: https://moj-analytical-services.github.io/splink/#use-cases
+      icon: fa-solid fa-globe
+---
+
+## Overview
+
+Information about the same patient may be held across multiple
+datasets, with missing identifiers, typographical errors or
+inconsistently recorded information.
+
+Splink uses probabilistic record linkage (Fellegi-Sunter) to
+estimate whether records relate to the same person or entity,
+drawing on agreement and disagreement across multiple fields.
+
+Features include configurable comparison functions, term
+frequency adjustments, unsupervised model training, clustering
+and interactive diagnostic visualisations.
+
+Splink supports local processing using DuckDB, as well as
+larger-scale processing using Apache Spark.
+
+The following presentation from PyData Global 2024 provides
+an introduction to Splink, including a practical demonstration
+of probabilistic record linkage and deduplication.
+
+{{< video https://www.youtube.com/watch?v=eQtFkI8f02U >}}
+
+## Adoption within NHS England
+
+NHS England has developed a
+[probabilistic linkage model](https://nhsengland.github.io/datascience/our_work/data-linkage-hub/linkage-projects/better-matching/)
+using Splink as part of its Data Linkage Hub.
+
+In October 2026, the Ministry of Justice
+[announced](https://mojdigital.blog.gov.uk/2026/10/15/from-messy-data-to-meaningful-connections-introducing-splink-5/)
+that NHS England had gone live with a new probabilistic data
+linkage service using Splink as its core engine.
+
+## Related projects
+
+[UK Address Matcher](https://github.com/moj-analytical-services/uk_address_matcher)
+builds on Splink to match UK addresses against canonical
+reference datasets.
