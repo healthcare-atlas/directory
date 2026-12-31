@@ -1,0 +1,82 @@
+---
+title: "uk_address_matcher"
+
+categories:
+  - General Open Analytics
+  - Machine Learning
+
+tool-language:
+  - Python
+
+status: '<span style="color: #D18B12FF">Gold</span>'
+
+author:
+  - name: Robin Linacre
+    affiliation: Ministry of Justice
+  - name: Thomas Hepworth
+    affiliation: Ministry of Justice
+
+date: "2026-12-31T00:00:00+00:00"
+
+pub-info:
+  project-type: '<i class="fa-solid fa-hospital"></i>'
+
+  rationale-for-status: |
+    UK Address Matcher is an actively maintained Python package for
+    address matching and geocoding that is
+    [gaining adoption across government](https://moj-analytical-services.github.io/uk_address_matcher/#use-cases).
+
+    The package has extensive automated tests and publicly
+    available, reproducible accuracy benchmarks.
+
+  abstract: |
+    `uk_address_matcher` is an open-source Python package developed
+    by the Ministry of Justice for matching incomplete or
+    inconsistently recorded UK addresses against a canonical
+    address list, such as Ordnance Survey AddressBase or OS NGD
+    Addresses.
+
+    With the widespread adoption of Unique Property Reference
+    Numbers (UPRNs) across government, the package provides a means
+    of assigning UPRNs to existing records, enabling linkage
+    between datasets and to associated geographical data.
+
+    A companion package, `ukam_os_builder`, simplifies the process
+    of accessing and preparing Ordnance Survey address data.
+
+  links:
+    - name: Code
+      url: https://github.com/moj-analytical-services/uk_address_matcher
+      icon: fa-brands fa-github
+    - name: Documentation
+      url: https://moj-analytical-services.github.io/uk_address_matcher/
+      icon: fa-solid fa-book
+    - name: PyPI
+      url: https://pypi.org/project/uk-address-matcher/
+      icon: fa-brands fa-python
+    - name: OS Builder
+      url: https://github.com/moj-analytical-services/ukam_os_builder
+      icon: fa-brands fa-github
+---
+
+## Overview
+
+Address matching is a common challenge when working with messy,
+inconsistent or incomplete address data.
+
+`uk_address_matcher` supports fast, transparent and reproducible
+address matching at scale, both locally and in cloud environments.
+
+Built on DuckDB, the package combines deterministic matching
+with probabilistic record linkage using
+[Splink](https://github.com/moj-analytical-services/splink).
+
+The package can match
+[100,000 addresses in approximately 30 seconds](https://moj-analytical-services.github.io/uk_address_matcher/performance/),
+without requiring address data to be sent to an external service.
+
+The companion package,
+[`ukam_os_builder`](https://github.com/moj-analytical-services/ukam_os_builder),
+provides a straightforward way to access and prepare Ordnance
+Survey reference data under the Public Sector Geospatial
+Agreement (PSGA).
